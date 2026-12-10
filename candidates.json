@@ -1679,7 +1679,77 @@
     "issued": "21-July-2026",
     "valid": "21-July-2028",
     "type": "Certificate"
+	},
+	 "TR151282": {
+    "candidateId": "TR151282",
+    "token": "bqdvrhQ1J1RESZa1B4R6uyBhoP4fRKjff094utgu3P672qq1C9E6aZlWtsQwTxbD5UAIB17UqSU2eO4CcUBYGtv8iYxODFtB2uVie4g3uS3Yb9FEeGBKAvujqHKtoqOrStVyz0U3t1Cqt4yhcRShzHQ7zJ9t118JHm5Y7EuWtT8b2VE5SFlYFJPWlMXcxdD41e2P3CX0thYLxqltoPW4BDgGWfCT7R2KhlWcWKyTelQ6zCqv8IxPCi6ia6HGhe7Qv88m6Vjxpqz2cRUKxe8BiIauMi79803PuDjkOIOuj7OTDKipEiI6iVPe9Ov9yeXZyMwX5fdrZeLPAfvfxRmT34mIIYkG5heGsuxYQxYZgxPOqY4JGz9zCIIFPdsQyAwRzziwxxDzk9voMydY",
+    "name": "Amit Kumar Maurya",
+    "sector": "Telecom",
+    "qpName": "Telecom Grameen Udhyami",
+    "qpCode": "TEL/Q4302",
+    "version": "1.0",
+    "grade": "B",
+    "documentId": "YQQLMO3axTHplWlh",
+    "issued": "17-Mar-2026",
+    "valid": "17-Mar-2028",
+    "type": "Certificate"
+	},
+	  "TR155041": {
+    "candidateId": "TR155041",
+    "token": "sbrLDX0lkcjiygJjAZcPEMDuIV1PaaphJ9usk2IXdm518XQMZflKCT9LYWCxOTeGY7eDCCPVC50d65wxVf7hM1wILUlUFzS1iOQfZG8vAKIMoFpFFqXspJF3xEB2WAEYD24UuqSFMusT71bgTPimroIl7fsbmOtuT2KsMzEmB4r3fsAIDGQKQA1fFY5lQ8YdaecA4zrlF2Ty2QOJY7SHxLkquO8sZBVPTdlaaXQe61ykDPZzJ6m2QaBFQRxioAvW0FjbWKdHPrZ7WpKBcZWhaM9U4xl6uBFsBoKSlI3wpOBegCuoiMtxjkC5pMmmdE7SvMw3ZpXHfG9jZOhtJP8McAHbVWggiU8lUxT8kS98DpXEqPAMQd6WAMc2YKV3MeayUTiAjqbvdsZawS0y",
+    "name": "Dhirendra Kumar Mishra",
+    "sector": "Telecom",
+    "qpName": "Telecom Grameen Udhyami",
+    "qpCode": "TEL/Q4302",
+    "version": "1.0",
+    "grade": "B",
+    "documentId": "iAHaCr9fb8xUapQg",
+    "issued": "17-Mar-2026",
+    "valid": "17-Mar-2028",
+    "type": "Certificate"
+	},
+	  "TR154548": {
+    "candidateId": "TR154548",
+    "token": "wmkmD1ZVLAvr10cgWbyT1oefEHoSC2BT3kFPkOD4QAao8aphfTKaqplmXDB0GIbcWfYavChkBlpZD5gAQEeykKiMmS8ElW8dvw6OhB0y3eFBFIB9MSMv4ujZR88ZUM68FvZGl5SVWVRptPTdrqB0j3j29hAUbg63kLCqOHacMUkGxDBYMxRyGYdbP7WclXYOXll5HYVbpTcUPdFiTHuwDhzDGr6vTVQorfiwaSQtD8xm1AzIrJWilM85wIh0wargpdf0Ihov6LbqKKt4FH1AvpDgzAGYzU3Ek8q9RZX2y9Kxr1tfL3PyZoj975OZG8eUsxw3bIlA8ZIvhBd9Uthwbr26GtdLEZmBbBYeixLpwTV1ETGTIRlwTJrjigMCXV8dpgQmrAqk9r68I9g2",
+    "name": "Diksha Yadav",
+    "sector": "Telecom",
+    "qpName": "Telecom Grameen Udhyami",
+    "qpCode": "TEL/Q4302",
+    "version": "1.0",
+    "grade": "B",
+    "documentId": "l7ueud9qsbhvVwdh",
+    "issued": "17-Mar-2026",
+    "valid": "17-Mar-2028",
+    "type": "Certificate"
+	},
+          "TR159027": {
+    "candidateId": "TR159027",
+    "token": "GmqOy08sUsT0gqvW544RcT1ZJsLDDKiWfl1EO6ltUUeo4mJZyuxYVSK4K1GHQsEBeGdGLmq2IhUx0CTry2H00YEj15mopHC9LxKl4s90WWImdkv9hEFEwe43k4RkseutAzmsxmzbgPPTTFbmakX5a7YttEijjg36aRdeFjxVMvLiBHKHr2ELeCyZujdHiSG4eh02XbFORVs7jVYMQvyRZicWlOrmTXmOJxSGSII0tmbxLxPQb8U0aLLeygaPeXUyVvTXof6LXirt7sRQymAIjI6Od4zgLqoWpJVY5xR2Yo8CRzwoGBa0CqSKfqDHZrSaiTg54xlDeLSgpD7jU7COCR6jGwBg6CcPybagrpOWPfvVqakikPDq7ibFh7q6FttTLjml81exdi5io8ru",
+    "name": "Arti",
+    "sector": "Telecom",
+    "qpName": "Telecom Grameen Udhyami",
+    "qpCode": "TEL/Q4302",
+    "version": "1.0",
+    "grade": "B",
+    "documentId": "1xmPIW7duGl9VZKC",
+    "issued": "17-Mar-2026",
+    "valid": "17-Mar-2028",
+    "type": "Certificate"
+	},
+  	  "TR151771": {
+    "candidateId": "TR151771",
+    "token": "Q8SBUxPmq7yBLGi75OFUs7MJFDJrgRt0qXITTCQpXTqvry0rxaY0JPiTVw1r93ocIHvmHMROs5fkaSPK2p1OkKSSEYrmxYpfMDCIOPB2L6A7cAaB3QlwhYRWlBvMWWcbXoK30aPwXCkvDytaJ1mMCEOXLw6GDySjs9YL0irhfYQmjFQH8BdIGoC582irDTO48MTEJKiBYwcxW2YFtevz3FyKpPKaqH4U3IAqLqGPQkRfbGDjrhPfghRXPvlP55jSHs3LFhHDGHS8tB46piEuOFChUk5aEZucVlU4rPWODusa22QhU7rhoCslH3ZLikf3x7FqEobX5Cy9RD0oDAW9tWT3vdc6qIhkXFcAKaAxOsAZAjIVoUqAb1xU8OicV4Atz9aJupqWof1m8bRA",
+    "name": "Sanjay",
+    "sector": "Telecom",
+    "qpName": "Telecom Grameen Udhyami",
+    "qpCode": "TEL/Q4302",
+    "version": "1.0",
+    "grade": "B",
+    "documentId": "qoqq4Xb9Pskfypf6",
+    "issued": "17-Mar-2026",
+    "valid": "17-Mar-2028",
+    "type": "Certificate"
 	}
-}  
+} 
 
 
