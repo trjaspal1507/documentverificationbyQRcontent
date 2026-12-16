@@ -1763,6 +1763,20 @@
     "issued": "11-June-2025",
     "valid": "11-June-2027",
     "type": "Certificate"
+		  },
+	  "TR624587": {
+    "candidateId": "TR624587",
+    "token": "BaXpisOGpoVPG1GjfpFOH0yvVuagRVEy9eQ5RjImxzuPIehGIB89679ttUWPQ5tatmyuILHZIH8Ht80z8IHD5jIQwaexYPXZbYAeMA7z6GR2FT0WADUZwHvfJDjVELAAyMfRRBj29FBjwJCa0Oju2YOGmBsrCBIaD2JDEY43OTGlwdTfQp8kjgzJvwGaB9bhQg8Lt3tJOCUJAr7ZTloIPkUXgFPEYmi9vZ8FZXtuYZ8hOEyJOeAcspI7lbV10lGV7mvzgF4KjUsLiPwfQipVKB3CxTpzz58a1wIYIY9VqRW447mSCpmpyK2HD9QuklFDtCUc64b4j7bYymJdh9y6EsAhu8VYYudCrla3jdemsI75memowC7koyR9SZesPMib4MUUAGYogwXW1dLh",
+    "name": "Shraddha Verma",
+    "sector": "Retail",
+    "qpName": "Retail Sales Assistant",
+    "qpCode": "RAS/Q0103",
+    "version": "4.0",
+    "grade": "B",
+    "documentId": "pR3RmUF4iCElapY3",
+    "issued": "11-Sep-2025",
+    "valid": "11-Sep-2027",
+    "type": "Certificate"
 	}
 } 
 
