@@ -1777,6 +1777,20 @@
     "issued": "11-Sep-2025",
     "valid": "11-Sep-2027",
     "type": "Certificate"
+		  },
+	  "TR87972": {
+    "candidateId": "TR87972",
+    "token": "tyv6FAgcy7HvubghIEJ8CitYaxcXuPtHKsEMGoaQGSr9QfOe86h5vzfztUA87qzzKV21IZqjW8P2pEdz4yrC3CswpedyFtEuJ8euF29Oyc6TIZiWsl7kZSZiXf1R3jKb354UehydDrPzPqSgvDmVhzodXcL9P1wrMPo0tfA5Y8tfP8QE6Rb9VKEBvur60M5YDVCIYfqbxKvVsWu1GbI7bOjqMLVxzgL2KSuEYsLYKCcCpR9uC7wz3i4E54gSfYlJhgzPD1swXr1V1PCYyBRuQ4tzTzQHu2oUC5d56MgUTQsIDZoDAEp3aIuBhkHqJSdXYI7L1PaSJbyByMXie1M9VrILFxyroD8IAxrQPzaZiABfKIOqQv1SoTdKIRSEoLIVRxm6uLdLVGxCdUk0",
+    "name": "Neelam Rajpoot",
+    "sector": "IT-ITes",
+    "qpName": "Digital Mitra",
+    "qpCode": "SSC/Q2212",
+    "version": "4.0",
+    "grade": "B",
+    "documentId": "e4V5JSj7hwhr5ia1",
+    "issued": "11-June-2025",
+    "valid": "11-June-2027",
+    "type": "Certificate"
 	}
 } 
 
