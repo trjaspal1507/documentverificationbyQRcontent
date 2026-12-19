@@ -1805,6 +1805,20 @@
     "issued": "11-Sep-2025",
     "valid": "11-Sep-2027",
     "type": "Certificate"
+		  },
+	  "TR667318": {
+    "candidateId": "TR667318",
+    "token": "dU0sw9obKs2SZrIxphU2LUDGbvUODVA8BwMl8K4cC7ZewT50j0YJHwHq8WgbqI142vlq2JvK7z5DL2pD50sF6grKEiK9gGBablbvo9hUTMMO3YQRxzUTsamq4kOyj0zGVFM53Sq5kcIDpmruGQabBtIAly658wVd5OufGLcItljYVw7ksBf1WrwKhKKRH85sFk3lsg7WFZ1KSsuM1T3IXyYOXb8sjdiZoA8rP0yWRmvheds78TtycUUvPVAMoIc8GORo3OcVVXGdzCgJViFcUhQalDlvOUIDMAyL6p8GRK0LyoCu8uMMdLxrT6Zhj5bWczWEG9MZpac7JxZ4b7AKisk1tTZ1hjy9CeTFqbGXwhoPQVWbQHKybC2aeitCZs2yHLI2hXQsrjkAa9cd",
+    "name": "Laiba Mirza",
+    "sector": "IT-ITes",
+    "qpName": "Digital Mitra",
+    "qpCode": "SSC/Q2212",
+    "version": "4.0",
+    "grade": "B",
+    "documentId": "STXUt4B9oWjWGCWB",
+    "issued": "11-June-2025",
+    "valid": "11-June-2027",
+    "type": "Certificate"
 	}
 } 
 
