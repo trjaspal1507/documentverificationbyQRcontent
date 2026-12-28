@@ -1833,6 +1833,20 @@
     "issued": "25-May-2026",
     "valid": "25-May-2028",
     "type": "Certificate"
+	  },
+	  "TR676251": {
+    "candidateId": "TR676251",
+    "token": "BGRHGXw5TQtLmxPPmDGEzi9gm4rj046KQ9YAStZ17wlPomqb9TV6h72YwGCuSVLBTCuMbEbfCeB3cF8fj7SJ1FmU7MPGvgWyswiMSYrqswEjTDu4i2OgUJibka8uYKU12F6y1GaO32jmRTMxFgAMvIIEwt4CYyUz7oYB6lYcWOxj2Ldug8YrKvRJVgxgiSPRivptGBoxF91kgms6kl8lfTLlU2q7byRE3yBHRb561h6i5z1ITH4ve87s3zSAIwybwZeEuzF0yiKRIqrm2zWBKqpwwtDpvrMp9fyizkUAdl3KEOZEoJ2j0PWXci519cHGLWjyvhzKp47cuyl8xQHhedaxlSdJDDVgatm0FDcALGdmE4OrdoSBq5Pid83Rh6fHhBrVDoyCsKt9Z142",
+    "name": "Ajay Kumar Gupta",
+    "sector": "Apparel",
+    "qpName": "Chikankari & Zardosi Artisan",
+    "qpCode": "QG-03-AP-03234-2024-V1-UPSCVT",
+    "version": "1.0",
+    "grade": "B",
+    "documentId": "F1tkdfw3pRvZquQL",
+    "issued": "15-May-2026",
+    "valid": "15-May-2028",
+    "type": "Certificate"
 	}
 } 
 
