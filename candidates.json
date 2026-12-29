@@ -1875,6 +1875,20 @@
     "issued": "02-Feb-2026",
     "valid": "02-Feb-2028",
     "type": "Certificate"
+	  },
+	  "TR674125": {
+    "candidateId": "TR674125",
+    "token": "puXwLglOdAfJrbwRSX1Psm5kH03oaoYJC482PXtRL1K9SdM6EeehyATKyxYicujMaseHym5AVhQEqQQyfL0TUVZaTqQOFxF1Rt3UDZThiz7hEXj2wrqZxcelvc9GMTgq8kCYKhdcKu7ltDgBcpmSv4dBO9Rg2YPdkg1920jYUDPd6YvxqAvk1Pj3rYeUr7uhICh7PimX55uvQztLeBjbMeZMX2SUrJ14SFXfeTtRkRcRtzLDrc44DLtPSFRKqIxtgH9YbF0HHWlcyUdzhzsErgywA5Am5BubsPHzzZzCGlboj6umHYQc7IBZSZf2amKSyaVXye4rX9PazoWLdxK43cDsX3UWmITtjgtHXP47J8edWvGwtQYQ17zuchiaIALERSWzQYkIYfg35Ixq",
+    "name": "Saurabh Singh",
+    "sector": "Apparel",
+    "qpName": "Chikankari & Zardosi Artisan",
+    "qpCode": "QG-03-AP-03234-2024-V1-UPSCVT",
+    "version": "1.0",
+    "grade": "B",
+    "documentId": "GAwEpaywBAR8i2Ae",
+    "issued": "15-June-2026",
+    "valid": "15-June-2028",
+    "type": "Certificate"
 	}
 } 
 
